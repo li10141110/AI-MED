@@ -120,36 +120,165 @@
 
 ---
 
-## 七、推荐书籍
+## 七、中国平台课程
 
-### 17. Deep Learning for Medical Image Analysis
+### 17. 学堂在线 - AI+医疗系列课程
+- **网址**: https://www.xuetangx.com/
+- **推荐课程**:
+  - "人工智能与医学" (清华大学)
+  - "深度学习与医学影像" (清华大学)
+  - "医疗大数据" (北京大学)
+- **评价**: ★★★★★ 中文最好的 AI 医疗课程资源，清华医学院和计算机系联合出品。适合中文学习者快速入门。
+
+### 18. 中国大学 MOOC - 医学 AI 课程
+- **网址**: https://www.icourse163.org/
+- **推荐课程**:
+  - "医学人工智能导论" (华中科技大学)
+  - "生物医学信号处理" (东南大学)
+  - "医学影像处理与分析" (上海交通大学)
+- **评价**: ★★★★ 覆盖多个中国顶尖高校的医学 AI 课程，部分内容与临床实践结合紧密。
+
+### 19. 智慧树 - 医疗信息化与 AI
+- **网址**: https://www.zhihuishu.com/
+- **推荐课程**:
+  - "医疗信息化与人工智能"
+  - "健康医疗大数据"
+- **评价**: ★★★ 偏医疗信息化方向，适合想了解中国医疗系统 AI 落地情况的人。
+
+---
+
+## 八、专业工具与框架教程
+
+### 20. MONAI (Medical Open Network for AI)
+- **网址**: https://monai.io/
+- **教程**: https://github.com/Project-MONAI/tutorials
+- **内容**: 专为医学影像 AI 设计的 PyTorch 框架，包含完整的教程和示例
+- **评价**: ★★★★★ **必学**。医学影像 AI 领域的"scikit-learn"，几乎所有主流医学影像工作都基于或兼容 MONAI。涵盖预处理、分割、分类、配准全流程。
+
+### 21. 3D Slicer + AI 扩展
+- **网址**: https://www.slicer.org/
+- **AI 扩展**: SlicerMONAI, TotalSegmentator, NN4C
+- **评价**: ★★★★ 医学影像可视化与标注的标准工具。学会使用 3D Slicer 对理解医学影像数据至关重要。
+
+### 22. NVIDIA Clara Train / FLARE
+- **网址**: https://developer.nvidia.com/clara
+- **内容**: 企业级医学影像 AI 训练框架 + 联邦学习框架
+- **评价**: ★★★★★ 如果要做工业级部署，NVIDIA Clara 是首选。包含预训练模型、联邦学习、部署工具链。
+
+### 23. OHIF Viewer (开源医学影像 Web 查看器)
+- **网址**: https://ohif.org/
+- **内容**: 基于 Web 的 DICOM 医学影像查看器，支持 AI 插件
+- **评价**: ★★★★ 了解医学影像的 Web 展示和标注流程，对开发 AI 产品很重要。
+
+---
+
+## 九、顶会教程与 Workshop
+
+### 24. MICCAI Tutorials & Workshops
+- **网址**: https://miccai.org/
+- **推荐**:
+  - MICCAI Tutorial Day (每年)
+  - MIDL (Medical Imaging with Deep Learning): https://medml.github.io/
+- **评价**: ★★★★★ 医学影像 AI 最顶级会议，教程内容由领域大牛讲授，紧跟最前沿。
+
+### 25. RSNA AI Course & Workshop
+- **网址**: https://www.rsna.org/education/ai
+- **内容**: RSNA 官方 AI 教育课程，面向放射科医生和工程师
+- **评价**: ★★★★★ 从临床应用角度讲解 AI，非常适合理解放射科对 AI 的真实需求。
+
+### 26. CHIL (Conference on Health, Inference, and Learning)
+- **网址**: https://www.chilconference.com/
+- **内容**: 医疗机器学习顶级会议，偏临床 NLP 和 EHR 分析
+- **评价**: ★★★★★ 如果你关注临床 NLP 方向，这是必跟的会议。
+
+### 27. Machine Learning for Health (ML4H) Workshop
+- **网址**: https://ml4h.org/
+- **内容**: NeurIPS 旗下的医疗 ML Workshop，每年有大量前沿工作
+- **评价**: ★★★★ 学术论文质量高，是跟踪最新研究的好渠道。
+
+---
+
+## 十、推荐书籍
+
+### 28. Deep Learning for Medical Image Analysis
 - **作者**: S. Kevin Zhou 等
 - **出版社**: Elsevier / Academic Press
 - **评价**: ★★★★★ 医学影像 AI 领域的经典教材，从基础到前沿全面覆盖。
 
-### 18. AI in Healthcare (Elsevier)
+### 29. AI in Healthcare (Elsevier)
 - **作者**: Jing Xu 等
 - **评价**: ★★★★ 偏综述性质，适合快速了解各子领域。
 
+### 30. Deep Medicine (Eric Topol)
+- **作者**: Eric Topol
+- **出版社**: Basic Books, 2019
+- **评价**: ★★★★★ Eric Topol 是医疗 AI 领域最有影响力的声音之一。这本书从医生视角讲述 AI 如何让医疗回归人文关怀，非常适合理解行业全景。
+
+### 31. The Topol Review (NHS, UK)
+- **网址**: https://www.gov.uk/government/publications/the-topol-review
+- **内容**: 英国 NHS 人工智能与技术评估报告
+- **评价**: ★★★★ 免费公开，对理解 AI 在国家医疗系统中的部署非常有参考价值。
+
 ---
 
-## 八、学习路径建议（针对你的背景）
+## 十一、学习路径建议（针对你的背景）
 
 ### Phase 1: 基础补充（2-4 周）
-1. **临床知识补充**: 完成 Coursera "Healthcare Specialization" (UPenn)
+1. **临床知识补充**: 完成 Coursera "Healthcare Specialization" (UPenn) 或 学堂在线 "人工智能与医学"
 2. **医学影像基础**: 完成 "Fundamentals of Medical Imaging" (Coursera)
-3. **生理信号入门**: 浏览 PhysioNet 教程
+3. **工具上手**: 安装 MONAI + 3D Slicer，跑通 tutorial 中的分割示例
+4. **生理信号入门**: 浏览 PhysioNet 教程
 
 ### Phase 2: 核心技术（4-8 周）
 1. **AI for Medicine Specialization** (DeepLearning.AI) - 核心课程
 2. **MIT 6.S897** - 深入理论
 3. **Stanford CS 371** - 基础模型前沿
+4. **MONAI 进阶**: 完成 MONAI 的完整 pipeline 教程（配准、分割、分类）
 
 ### Phase 3: 实战提升（持续）
 1. 在 Grand Challenge 或 Kaggle 上参加医学影像竞赛
 2. 使用 MIMIC-IV 做 Clinical NLP 项目
-3. 跟踪 MICCAI、RSNA、NeurIPS Healthcare 等顶会论文
+3. 跟踪 MICCAI、RSNA、NeurIPS Healthcare、CHIL 等顶会论文
+4. 参加 MICCAI / RSNA 的 Workshop 和 Tutorial
+
+### Phase 4: 前沿跟踪（长期）
+1. 订阅 arXiv cs.CV + q-bio.QM + eess.IV 分类
+2. 关注 Med-PaLM、BiomedCLIP、MedSAM 等基础模型的最新进展
+3. 参与 MIDL、CHIL、ML4H 等会议
+4. 尝试在 NVIDIA FLARE 上部署联邦学习实验
 
 ---
 
-> 最后更新: 2026-08
+## 十二、推荐关注
+
+### 32. arXiv 分类
+- `cs.CV` + `eess.IV` - 医学影像 AI
+- `cs.CL` + `q-bio.QM` - 临床 NLP
+- `cs.LG` + `stat.ML` - 机器学习理论
+
+### 33. 重要会议
+- **MICCAI**: 医学影像 AI 顶会
+- **RSNA**: 放射学 AI
+- **NeurIPS Healthcare**: 医疗机器学习
+- **CHIL**: 健康信息学
+- **MIDL**: Medical Imaging with Deep Learning
+- **ML4H**: Machine Learning for Health Workshop
+
+### 34. 重要期刊
+- *Nature Medicine* - 临床 AI 研究
+- *The Lancet Digital Health* - 数字医疗
+- *Medical Image Analysis* - 医学影像
+- *JAMIA* - 美国医学信息学杂志
+- *npj Digital Medicine* - 数字医疗
+
+### 35. 开源项目
+- [MONAI](https://monai.io) - 医学影像 AI 框架（必学）
+- [BioNeMo](https://developer.nvidia.com/bionemo) - NVIDIA 生物医学 AI
+- [TotalSegmentator](https://github.com/wasserth/TotalSegmentator) - CT 全身分割
+- [OHIF Viewer](https://ohif.org) - 开源医学影像查看器
+- [scikit-learn](https://scikit-learn.org) - 通用 ML
+- [transformers](https://huggingface.co/transformers) - NLP 模型库
+
+---
+
+> 最后更新: 2025 年 8 月
