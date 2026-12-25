@@ -1,284 +1,253 @@
-# AI 医疗方向 - 在线课程与学习资料汇总
+# AI 医疗课程与学习资料
 
-> 针对有 CV/NLP 背景、医学图像与生理学有基础了解的学习者精选
+**中文** | [English](./courses.en.md)
+
+> 共 35 项，面向有 CV/NLP 背景、对医学图像与生理学有基础了解的学习者。🆕 表示 2026 年 12 月更新时新增。星级沿用原列表，新增条目暂不评分。
 
 ---
 
 ## 一、Coursera 平台
 
-### 1. AI for Medicine Specialization (DeepLearning.AI)
-- **网址**: https://www.coursera.org/specializations/ai-for-medicine
-- **课程结构**: 3 门子课程，覆盖诊断、预后、治疗全链路
-  - Course 1: AI for Medical Diagnosis（医学影像诊断）
-  - Course 2: AI for Medical Prognosis（临床预后预测）
-  - Course 3: AI for Treatment（治疗方案优化）
-- **讲师**: Andrew Ng, Pranav Rajpurkar 等
-- **评价**: ★★★★★ 最系统的 AI 医疗入门课程，从影像学诊断到临床决策全流程覆盖。代码练习使用真实医疗数据（X-ray、病理切片），非常适合有 CV 基础的人快速上手。缺点是对临床医学知识讲解较浅。
+### 1. AI for Medicine 专项课程 (DeepLearning.AI)
+- **网址**：https://www.coursera.org/specializations/ai-for-medicine
+- **内容**：共 3 门课：医学诊断、预后预测、治疗。主讲 Pranav Rajpurkar。
+- **评价**：★★★★★ 最系统的动手入门课，适合有 CV 基础的人。内容早于大模型时代，需配合第 9 和第 10 项补充。
 
-### 2. Clinical Specialization for Data Science (Johns Hopkins)
-- **网址**: https://www.coursera.org/specializations/clinical-data-science
-- **内容**: 临床数据科学方法论，包括临床流程理解、EHR 数据分析、临床决策支持
-- **评价**: ★★★★ 偏临床信息学方向，适合想了解医疗数据特殊性（如 EHR、ICD 编码）的人。与 AI 技术直接关联较弱，但对理解医疗场景至关重要。
+### 2. AI in Healthcare 专项课程 (Stanford) 🆕
+- **网址**：https://www.coursera.org/specializations/ai-healthcare
+- **内容**：涵盖医疗体系、临床数据、医疗机器学习、AI 应用评估，最后有综合项目。
+- **评价**：对“如何评估与部署”讲得尤其好，编程内容较少。替代原列表中已失效的 Stanford 链接。
 
-### 3. Healthcare Specialization (UPenn)
-- **网址**: https://www.coursera.org/specializations/healthcare
-- **内容**: 医疗系统概论、医疗数据分析、医疗政策与质量改善
-- **评价**: ★★★★ 宾大医学院出品，偏管理和系统视角。如果你想知道 AI 在真实医疗系统中如何落地，这门课提供了很好的行业全景。
+### 3. Deep Learning for Healthcare 专项课程 (UIUC) 🆕
+- **网址**：https://www.coursera.org/specializations/deep-learning-healthcare
+- **内容**：从神经网络基础讲到 CNN、RNN、图神经网络等在医疗数据上的应用。
+- **评价**：侧重 EHR 与健康数据，正好补上第 1 项以影像为主的不足。
 
-### 4. Introduction to Medical AI (Stanford Online via Coursera)
-- **网址**: https://online.stanford.edu/courses/ai-medicine
-- **内容**: 斯坦福 AI 医疗入门，涵盖影像分析、基因组学、临床 NLP
-- **评价**: ★★★★★ 斯坦福 AI 实验室背景，内容紧跟前沿。特别适合 NLP 背景的人——临床 NLP 部分讲得很深入，包括 FHIR、医学术语标准化等。
+### 4. Clinical Data Science 专项课程 (University of Colorado)
+- **网址**：https://www.coursera.org/specializations/clinical-data-science
+- **内容**：共 6 门课，包括临床数据模型与质量、患者人群识别、临床 NLP、预测建模。
+- **评价**：★★★★ 适合了解 EHR 数据的特殊性，含一门临床 NLP 课。
 
----
+### 5. 医疗行业与管理专项课程 (UPenn)
+- **网址**：https://www.coursera.org/specializations/healthcare-administration-management
+- **内容**：介绍美国医疗体系、支付方式与机构运营。
+- **评价**：★★★★ 偏管理视角，帮助理解 AI 产品在医疗系统中如何落地。
 
-## 二、edX 平台
-
-### 5. AI in Healthcare (Georgia Tech)
-- **网址**: https://www.edx.org/learn/artificial-intelligence/georgia-institute-of-technology-ai-in-healthcare
-- **内容**: AI 在医疗中的应用全景：影像、基因组、临床决策、手术机器人
-- **评价**: ★★★★ Georgia Tech 的 AI 强项课程，覆盖面广。适合想快速建立 AI 医疗全景认知的人，技术深度中等。
-
-### 6. Data Science for Genomics (HarvardX)
-- **网址**: https://www.edx.org/learn/data-science/harvard-university-data-science-for-genomics
-- **内容**: 基因组学数据分析，包括变异检测、GWAS、单细胞分析
-- **评价**: ★★★★ 如果你关注基因组+AI 交叉方向，这是很好的起点。需要一定统计学基础。
+### 6. 医学成像原理课程（EPFL、KAIST、Yale） 🆕
+- **网址**：[EPFL 生物医学成像 I](https://www.coursera.org/learn/biomedical-imaging-i) · [EPFL 生物医学成像 II](https://www.coursera.org/learn/biomedical-imaging-ii) · [KAIST MRI 基础](https://www.coursera.org/learn/mri-fundamentals) · [Yale 诊断影像导论](https://www.coursera.org/learn/diagnosticimaging)
+- **内容**：前三门讲成像物理，Yale 课程从临床角度讲如何读片。
+- **评价**：有 CV 背景的人最容易忽视成像原理，建议至少选一门。
 
 ---
 
-## 三、Udacity / Fast.ai / 其他
+## 二、MIT 与 Harvard
 
-### 7. Fast.ai - Practical Deep Learning for Coders
-- **网址**: https://course.fast.ai/
-- **相关章节**: 医学影像分析部分、迁移学习实战
-- **评价**: ★★★★★ 虽然不是专门的医疗课程，但其 top-down 的教学方法特别适合有 CV 背景的人快速应用到医学影像。社区有大量医学影像实战项目（Kaggle 比赛、开源项目）。
+### 7. MIT 6.S897 Machine Learning for Healthcare
+- **网址**：[OpenCourseWare（2019 春）](https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/) · [后续版本（2023）](https://mlhcmit.github.io/2023/index.html)
+- **内容**：主讲 David Sontag 与 Peter Szolovits。涵盖临床数据、风险分层、因果推断、影像、公平性等，有完整视频与讲义。
+- **评价**：★★★★★ 医疗机器学习的经典研究生课程，方法论部分至今不过时。
 
-### 8. Fast.ai - Part 2: Deep Learning from the Foundations
-- **网址**: https://github.com/fastai/course22
-- **评价**: ★★★★ 深入理解模型底层，有助于你理解为什么某些架构在医疗任务上表现更好（如 U-Net 变体、Vision Transformer）。
+### 8. MIT HST.953 Clinical Data Learning, Visualization, and Deployments 🆕
+- **网址**：https://ocw.mit.edu/courses/hst-953-clinical-data-learning-visualization-and-deployments-fall-2024/pages/syllabus/
+- **内容**：2024 秋季课程，主讲 Marzyeh Ghassemi、Leo Celi、Adam Rodman 与 Ned McCague。
+- **评价**：重视真实临床数据与部署问题，可作为第 7 项的更新补充。
 
----
-
-## 四、斯坦福 / MIT 公开课
-
-### 9. Stanford CS231n / CS224n 医疗应用实例
-- **网址**: 
-  - CS231n: https://cs231n.stanford.edu/ （CV 基础，含医学影像案例）
-  - CS224n: https://web.stanford.edu/class/cs224n/ （NLP 基础，含临床 NLP 案例）
-- **评价**: ★★★★★ 这两门课是 CV 和 NLP 的圣经级课程。虽然不专门讲医疗，但课程项目和案例中有大量医疗应用（如放射学报告生成、临床问答系统）。你的 CV/NLP 背景会让你学得很顺畅。
-
-### 10. MIT 6.S897 - Deep Learning for Healthcare
-- **网址**: https://mlforhealth.github.io/pub/6.S897/
-- **内容**: 医疗深度学习专题，覆盖电子病历、医学影像、药物发现、临床决策
-- **讲师**: David Sontag (MIT)
-- **评价**: ★★★★★ 医疗 AI 领域最权威的研究生课程之一。David Sontag 是医疗 AI 顶刊常客，课程内容非常贴近实际临床需求。强烈推荐给有 ML 基础想进入医疗的人。
-
-### 11. Stanford CS 371 - Biomedical Foundation Models
-- **网址**: https://curtislanglotz.github.io/cs371/
-- **内容**: 生物医学基础模型（Foundation Models），涵盖医学影像、临床文本、基因组学的大模型
-- **讲师**: Curtis Langlotz (Stanford Radiology & CS)
-- **评价**: ★★★★★ 2024 年新开课程，紧跟大模型在医疗领域的最新进展。涵盖 Med-PaLM、BioViL、基因组基础模型等前沿内容。对想了解多模态医疗大模型的人非常有价值。
+### 9. Harvard AIM 2: Artificial Intelligence in Medicine II 🆕
+- **网址**：https://zitniklab.hms.harvard.edu/AIM2
+- **内容**：2026 春季课程，主讲 Marinka Zitnik。涵盖 NLP、生成式 AI、智能体、医学影像、可信 AI、图与分子 AI、多模态融合。
+- **评价**：内容最新的公开课之一，每周幻灯片与阅读清单均可免费获取。
 
 ---
 
-## 五、专项技能课程
+## 三、斯坦福公开课
 
-### 12. Medical Image Analysis (Coursera - various)
-- **推荐课程**:
-  - "Fundamentals of Medical Imaging" (University of Luxembourg): https://www.coursera.org/learn/fundamentals-medical-imaging
-  - "AI for Radiology" (various providers)
-- **评价**: ★★★★ 如果你要深入医学影像 AI，需要了解成像原理（CT、MRI、X-ray 的物理基础）。对 CV 背景的人来说，理解成像原理有助于设计更好的算法。
+### 10. Stanford BMDS 271 / CS 277: Foundation Models for Healthcare 🆕
+- **网址**：https://web.stanford.edu/class/cs277/index.html
+- **内容**：2026 冬季课程，主讲 Akshay Chaudhari、James Zou 与 Tanveer Syeda-Mahmood。涵盖医疗基础模型的训练、评估与部署。
+- **评价**：最适合想做医疗大模型的 CV/NLP 学习者。替代原列表中已失效的 CS 371 链接。
 
-### 13. Clinical NLP Resources
-- **推荐资源**:
-  - MIMIC-III/IV 数据库教程: https://mimic.mit.edu/
-  - n2c2 (National NLP Clinical Challenges): https://n2c2.dbmi.hms.harvard.edu/
-  - ClinicalBERT / BioBERT 论文及代码
-- **评价**: ★★★★★ 对 NLP 背景的人来说，Clinical NLP 是最直接的应用方向。MIMIC 数据集是入门必备，n2c2 竞赛提供了很好的练习项目。
+### 11. Stanford CS231n / CS224n
+- **网址**：[CS231n（计算机视觉）](https://cs231n.stanford.edu/) · [CS224n（自然语言处理）](https://web.stanford.edu/class/cs224n/)
+- **内容**：通用 CV 与 NLP 核心课程，并非医疗专门课程。
+- **评价**：★★★★★ 基础不牢时先补这两门，课程项目可以选医疗题目。
 
 ---
 
-## 六、实践平台与数据集
+## 四、edX 与 Fast.ai
 
-### 14. Kaggle 医疗竞赛与数据集
-- **网址**: https://www.kaggle.com/
-- **推荐竞赛**:
-  - RSNA 系列（肺炎检测、脑出血检测等）
-  - SIIM（医学影像分割）
-  - MIMIC 相关竞赛
-- **评价**: 最好的实战平台，有真实医疗数据和社区讨论。
+### 12. Data Analysis for Life Sciences (HarvardX)
+- **网址**：[系列课程](https://harvardonline.harvard.edu/program/data-analysis-for-life-sciences) · [功能基因组学案例](https://www.edx.org/learn/data-analysis/harvard-university-case-studies-in-functional-genomics)
+- **内容**：以 R 语言讲授统计推断、高维数据与基因组数据分析。
+- **评价**：★★★★ 想进入基因组方向的扎实起点，需要一定统计基础。
 
-### 15. Grand Challenge (grand-challenge.org)
-- **网址**: https://grand-challenge.org/
-- **内容**: 医学影像 AI 竞赛平台，包含大量持续更新的挑战赛
-- **评价**: ★★★★★ 比 Kaggle 更专业的医学影像 AI 平台，连接学术界和工业界。
+### 13. Fast.ai: Practical Deep Learning for Coders
+- **网址**：https://course.fast.ai/
+- **内容**：自上而下的深度学习实践课程，免费。
+- **评价**：★★★★★ 非医疗专门课程，但能帮你快速把模型用到自己的影像数据上。
 
-### 16. PhysioNet
-- **网址**: https://physionet.org/
-- **内容**: 生理信号数据集（ECG、EEG、睡眠数据等）
-- **评价**: ★★★★ 如果你对生理学信号处理感兴趣，这是最大的公开数据源。
+### 14. Fast.ai Part 2: From Deep Learning Foundations to Stable Diffusion
+- **网址**：https://course.fast.ai/Lessons/part2.html
+- **内容**：从零实现扩散模型，深入训练细节。
+- **评价**：★★★★ 对医学图像生成与合成数据方向很有帮助。
 
 ---
 
-## 七、中国平台课程
+## 五、中国平台课程
 
-### 17. 学堂在线 - AI+医疗系列课程
-- **网址**: https://www.xuetangx.com/
-- **推荐课程**:
-  - "人工智能与医学" (清华大学)
-  - "深度学习与医学影像" (清华大学)
-  - "医疗大数据" (北京大学)
-- **评价**: ★★★★★ 中文最好的 AI 医疗课程资源，清华医学院和计算机系联合出品。适合中文学习者快速入门。
+### 15. 学堂在线：人工智能与医学数据计算 🆕
+- **网址**：[课程介绍](https://classcentral.com/course/xuetangx-369740) · [学堂在线](https://www.xuetangx.com/)
+- **内容**：由卡内基梅隆大学开设，讲授深度学习基础（CNN、梯度下降、反向传播），并含一个医学数据项目。
+- **评价**：适合希望在中文平台上学习的初学者。
 
-### 18. 中国大学 MOOC - 医学 AI 课程
-- **网址**: https://www.icourse163.org/
-- **推荐课程**:
-  - "医学人工智能导论" (华中科技大学)
-  - "生物医学信号处理" (东南大学)
-  - "医学影像处理与分析" (上海交通大学)
-- **评价**: ★★★★ 覆盖多个中国顶尖高校的医学 AI 课程，部分内容与临床实践结合紧密。
+### 16. 中国大学 MOOC：医学影像
+- **网址**：[武汉大学 Medical Imaging](https://www.icourse163.org/course/WHU1-1473039162) · [平台首页](https://www.icourse163.org/)
+- **内容**：武汉大学课程共 8 章 34 讲，涵盖 X 线、CT、MRI 与介入成像的原理和常见疾病表现。
+- **评价**：★★★★ 其他高校课程可搜索“医学人工智能”“医学图像处理”，以当期开课为准。
 
-### 19. 智慧树 - 医疗信息化与 AI
-- **网址**: https://www.zhihuishu.com/
-- **推荐课程**:
-  - "医疗信息化与人工智能"
-  - "健康医疗大数据"
-- **评价**: ★★★ 偏医疗信息化方向，适合想了解中国医疗系统 AI 落地情况的人。
+### 17. 智慧树
+- **网址**：https://www.zhihuishu.com/
+- **内容**：面向高校的共享课平台，可搜索医疗信息化与健康大数据课程。
+- **评价**：★★★ 多数课程需通过学校选课，个人学习者优先考虑前两项。
 
 ---
 
-## 八、专业工具与框架教程
+## 六、临床 NLP 与数据资源
 
-### 20. MONAI (Medical Open Network for AI)
-- **网址**: https://monai.io/
-- **教程**: https://github.com/Project-MONAI/tutorials
-- **内容**: 专为医学影像 AI 设计的 PyTorch 框架，包含完整的教程和示例
-- **评价**: ★★★★★ **必学**。医学影像 AI 领域的"scikit-learn"，几乎所有主流医学影像工作都基于或兼容 MONAI。涵盖预处理、分割、分类、配准全流程。
+### 18. 临床 NLP 资源
+- **网址**：[MIMIC 文档](https://mimic.mit.edu/) · [n2c2 数据集](https://n2c2.dbmi.hms.harvard.edu/data-sets)
+- **内容**：MIMIC 是最常用的公开电子病历数据库，n2c2 提供带标注的临床文本任务。
+- **评价**：★★★★★ NLP 背景的人最直接的切入点。两者都需申请权限，请尽早提交。
 
-### 21. 3D Slicer + AI 扩展
-- **网址**: https://www.slicer.org/
-- **AI 扩展**: SlicerMONAI, TotalSegmentator, NN4C
-- **评价**: ★★★★ 医学影像可视化与标注的标准工具。学会使用 3D Slicer 对理解医学影像数据至关重要。
+### 19. PhysioNet
+- **网址**：https://physionet.org/
+- **内容**：生理信号与临床数据集平台（ECG、EEG、睡眠、ICU），MIMIC 也在此托管。
+- **评价**：★★★★ 对生理信号感兴趣的首选数据源。
 
-### 22. NVIDIA Clara Train / FLARE
-- **网址**: https://developer.nvidia.com/clara
-- **内容**: 企业级医学影像 AI 训练框架 + 联邦学习框架
-- **评价**: ★★★★★ 如果要做工业级部署，NVIDIA Clara 是首选。包含预训练模型、联邦学习、部署工具链。
+### 20. Kaggle 医疗竞赛
+- **网址**：https://www.kaggle.com/competitions
+- **内容**：包含 RSNA、SIIM 等医学影像竞赛的数据与优秀方案。
+- **评价**：★★★★ 重点阅读获奖方案的讨论区，收获比单纯提交更大。
 
-### 23. OHIF Viewer (开源医学影像 Web 查看器)
-- **网址**: https://ohif.org/
-- **内容**: 基于 Web 的 DICOM 医学影像查看器，支持 AI 插件
-- **评价**: ★★★★ 了解医学影像的 Web 展示和标注流程，对开发 AI 产品很重要。
-
----
-
-## 九、顶会教程与 Workshop
-
-### 24. MICCAI Tutorials & Workshops
-- **网址**: https://miccai.org/
-- **推荐**:
-  - MICCAI Tutorial Day (每年)
-  - MIDL (Medical Imaging with Deep Learning): https://medml.github.io/
-- **评价**: ★★★★★ 医学影像 AI 最顶级会议，教程内容由领域大牛讲授，紧跟最前沿。
-
-### 25. RSNA AI Course & Workshop
-- **网址**: https://www.rsna.org/education/ai
-- **内容**: RSNA 官方 AI 教育课程，面向放射科医生和工程师
-- **评价**: ★★★★★ 从临床应用角度讲解 AI，非常适合理解放射科对 AI 的真实需求。
-
-### 26. CHIL (Conference on Health, Inference, and Learning)
-- **网址**: https://www.chilconference.com/
-- **内容**: 医疗机器学习顶级会议，偏临床 NLP 和 EHR 分析
-- **评价**: ★★★★★ 如果你关注临床 NLP 方向，这是必跟的会议。
-
-### 27. Machine Learning for Health (ML4H) Workshop
-- **网址**: https://ml4h.org/
-- **内容**: NeurIPS 旗下的医疗 ML Workshop，每年有大量前沿工作
-- **评价**: ★★★★ 学术论文质量高，是跟踪最新研究的好渠道。
+### 21. Grand Challenge
+- **网址**：https://grand-challenge.org/
+- **内容**：生物医学影像竞赛平台，持续更新。
+- **评价**：★★★★★ 比 Kaggle 更贴近学术研究，适合检验分割与检测算法。
 
 ---
 
-## 十、推荐书籍
+## 七、专业工具与框架
 
-### 28. Deep Learning for Medical Image Analysis
-- **作者**: S. Kevin Zhou 等
-- **出版社**: Elsevier / Academic Press
-- **评价**: ★★★★★ 医学影像 AI 领域的经典教材，从基础到前沿全面覆盖。
+### 22. MONAI
+- **网址**：[官网](https://monai.io/) · [教程](https://github.com/Project-MONAI/tutorials)
+- **内容**：基于 PyTorch 的医学影像 AI 框架，教程覆盖预处理、分割、分类与配准。
+- **评价**：★★★★★ **必学**。做医学影像几乎绕不开。
 
-### 29. AI in Healthcare (Elsevier)
-- **作者**: Jing Xu 等
-- **评价**: ★★★★ 偏综述性质，适合快速了解各子领域。
+### 23. MedGemma 官方教程 (Google) 🆕
+- **网址**：[入门指南](https://developers.google.com/health-ai-developer-foundations/medgemma/get-started) · [Notebooks](https://github.com/Google-Health/medgemma/tree/main/notebooks)
+- **内容**：开放权重医疗模型的推理与微调示例。MedGemma 2 已于 2026 年 12 月发布，含 26B MoE 与可在手机上运行的 E4B 版本，支持工具调用。
+- **评价**：上手医疗多模态大模型的最快方式。使用前请阅读许可条款。
 
-### 30. Deep Medicine (Eric Topol)
-- **作者**: Eric Topol
-- **出版社**: Basic Books, 2019
-- **评价**: ★★★★★ Eric Topol 是医疗 AI 领域最有影响力的声音之一。这本书从医生视角讲述 AI 如何让医疗回归人文关怀，非常适合理解行业全景。
+### 24. 3D Slicer 与 AI 扩展
+- **网址**：[官网](https://www.slicer.org/) · [TotalSegmentator](https://github.com/wasserth/TotalSegmentator)
+- **内容**：开源医学影像可视化与标注软件，可安装 MONAI 与 TotalSegmentator 等扩展。
+- **评价**：★★★★ 学会用它看数据，能避免很多建模错误。
 
-### 31. The Topol Review (NHS, UK)
-- **网址**: https://www.gov.uk/government/publications/the-topol-review
-- **内容**: 英国 NHS 人工智能与技术评估报告
-- **评价**: ★★★★ 免费公开，对理解 AI 在国家医疗系统中的部署非常有参考价值。
+### 25. NVIDIA 医疗开发平台与 FLARE
+- **网址**：[开发者资源](https://developer.nvidia.com/clara) · [FLARE](https://github.com/NVIDIA/NVFlare)
+- **内容**：开发者页面汇总 BioNeMo（生命科学）、Holoscan（医疗设备）、Isaac for Healthcare（机器人）与 Parabricks（基因组）。FLARE 是开源联邦学习框架。
+- **评价**：★★★★ 原列表中的 Clara Train 已不在该页面上，影像训练请使用 MONAI。
 
----
-
-## 十一、学习路径建议（针对你的背景）
-
-### Phase 1: 基础补充（2-4 周）
-1. **临床知识补充**: 完成 Coursera "Healthcare Specialization" (UPenn) 或 学堂在线 "人工智能与医学"
-2. **医学影像基础**: 完成 "Fundamentals of Medical Imaging" (Coursera)
-3. **工具上手**: 安装 MONAI + 3D Slicer，跑通 tutorial 中的分割示例
-4. **生理信号入门**: 浏览 PhysioNet 教程
-
-### Phase 2: 核心技术（4-8 周）
-1. **AI for Medicine Specialization** (DeepLearning.AI) - 核心课程
-2. **MIT 6.S897** - 深入理论
-3. **Stanford CS 371** - 基础模型前沿
-4. **MONAI 进阶**: 完成 MONAI 的完整 pipeline 教程（配准、分割、分类）
-
-### Phase 3: 实战提升（持续）
-1. 在 Grand Challenge 或 Kaggle 上参加医学影像竞赛
-2. 使用 MIMIC-IV 做 Clinical NLP 项目
-3. 跟踪 MICCAI、RSNA、NeurIPS Healthcare、CHIL 等顶会论文
-4. 参加 MICCAI / RSNA 的 Workshop 和 Tutorial
-
-### Phase 4: 前沿跟踪（长期）
-1. 订阅 arXiv cs.CV + q-bio.QM + eess.IV 分类
-2. 关注 Med-PaLM、BiomedCLIP、MedSAM 等基础模型的最新进展
-3. 参与 MIDL、CHIL、ML4H 等会议
-4. 尝试在 NVIDIA FLARE 上部署联邦学习实验
+### 26. OHIF Viewer
+- **网址**：https://ohif.org/
+- **内容**：基于 Web 的开源 DICOM 影像查看器。
+- **评价**：★★★★ 开发影像 AI 产品时，了解展示与标注流程很有帮助。
 
 ---
 
-## 十二、推荐关注
+## 八、会议与专业培训
 
-### 32. arXiv 分类
-- `cs.CV` + `eess.IV` - 医学影像 AI
-- `cs.CL` + `q-bio.QM` - 临床 NLP
-- `cs.LG` + `stat.ML` - 机器学习理论
+### 27. RSNA Imaging AI Certificate
+- **网址**：[证书项目](https://www.rsna.org/ai-certificate) · [2026 年进展](https://www.rsna.org/news/2026/october/rsna-ai-certificate-program-success)
+- **内容**：北美放射学会的 AI 证书课程，分为基础（2.0 版）、进阶、急诊与胸部等方向。
+- **评价**：★★★★★ 从临床角度理解放射科对 AI 的真实需求。
 
-### 33. 重要会议
-- **MICCAI**: 医学影像 AI 顶会
-- **RSNA**: 放射学 AI
-- **NeurIPS Healthcare**: 医疗机器学习
-- **CHIL**: 健康信息学
-- **MIDL**: Medical Imaging with Deep Learning
-- **ML4H**: Machine Learning for Health Workshop
+### 28. MICCAI
+- **网址**：https://miccai.org/
+- **内容**：医学影像计算与计算机辅助介入的顶级会议，每年设有教程与 Workshop。
+- **评价**：★★★★★ 论文全文公开，是跟踪影像方向的首选。
 
-### 34. 重要期刊
-- *Nature Medicine* - 临床 AI 研究
-- *The Lancet Digital Health* - 数字医疗
-- *Medical Image Analysis* - 医学影像
-- *JAMIA* - 美国医学信息学杂志
-- *npj Digital Medicine* - 数字医疗
+### 29. MIDL
+- **网址**：[官网](https://midl.io/) · [2026 年会议](https://2026.midl.io/)
+- **内容**：Medical Imaging with Deep Learning，专注深度学习与医学影像。
+- **评价**：规模适中，短文轨道适合首次投稿。
 
-### 35. 开源项目
-- [MONAI](https://monai.io) - 医学影像 AI 框架（必学）
-- [BioNeMo](https://developer.nvidia.com/bionemo) - NVIDIA 生物医学 AI
-- [TotalSegmentator](https://github.com/wasserth/TotalSegmentator) - CT 全身分割
-- [OHIF Viewer](https://ohif.org) - 开源医学影像查看器
-- [scikit-learn](https://scikit-learn.org) - 通用 ML
-- [transformers](https://huggingface.co/transformers) - NLP 模型库
+### 30. CHIL
+- **网址**：[官网](https://www.chilconference.org/) · [2026 论文集](https://proceedings.mlr.press/v333)
+- **内容**：Conference on Health, Inference, and Learning，关注 EHR、因果推断与公平性。
+- **评价**：★★★★★ 临床 NLP 与 EHR 方向必跟。
+
+### 31. ML4H
+- **2025 论文集**：https://proceedings.mlr.press/v297
+- **内容**：Machine Learning for Health。最初是 NeurIPS Workshop，现为独立研讨会。
+- **评价**：★★★★ 论文质量高，适合跟踪最新方法。
 
 ---
 
-> 最后更新: 2025 年 8 月
+## 九、推荐书籍与报告
+
+### 32. Deep Learning for Medical Image Analysis（第 2 版）
+- **网址**：https://shop.elsevier.com/books/deep-learning-for-medical-image-analysis/zhou/978-0-323-85124-4
+- **内容**：S. Kevin Zhou、Hayit Greenspan、Dinggang Shen 主编，Academic Press。
+- **评价**：★★★★★ 医学影像 AI 的标准教材，请选择第 2 版。
+
+### 33. Artificial Intelligence in Healthcare
+- **网址**：https://shop.elsevier.com/books/artificial-intelligence-in-healthcare/bohr/978-0-12-818438-7
+- **内容**：Adam Bohr 与 Kaveh Memarzadeh 主编，Academic Press，2020。
+- **评价**：★★★★ 综述性质，适合快速了解各子领域，但不含大模型内容。
+
+### 34. Deep Medicine
+- **内容**：Eric Topol 著，Basic Books，2019。
+- **评价**：★★★★★ 从医生视角讨论 AI 如何让医疗回归人文关怀。
+
+### 35. The Topol Review (NHS)
+- **网址**：https://topol.hee.nhs.uk/the-topol-review
+- **内容**：英国 NHS 关于医疗人员如何应对数字化未来的独立报告，2019 年发布。
+- **评价**：★★★★ 免费公开，适合了解国家级医疗系统的规划思路。
+
+---
+
+## 十、学习路径建议
+
+### 阶段 1：打基础（2–4 周）
+1. 选一门成像原理课（第 6 项）
+2. 学习 Stanford AI in Healthcare 的前两门课，了解医疗体系与临床数据（第 2 项）
+3. 安装 MONAI 与 3D Slicer，跑通一个分割教程（第 22、24 项）
+4. 提交 MIMIC 与 n2c2 的数据访问申请
+
+### 阶段 2：核心技术（4–8 周）
+1. 完成 AI for Medicine（第 1 项）
+2. 学习 MIT 6.S897，重点看风险分层、因果推断与公平性（第 7 项）
+3. 阅读 Stanford BMDS 271 或 Harvard AIM 2 的幻灯片与论文（第 10、9 项）
+
+### 阶段 3：动手项目（持续）
+1. 在自己的任务上微调 MedGemma（第 23 项）
+2. 参加一次 Grand Challenge 或 Kaggle 竞赛，并以 nnU-Net 为基线
+3. 用 MIMIC-IV 完成一个临床 NLP 项目，并做外部验证或分人群评估
+
+### 阶段 4：跟踪前沿（长期）
+1. 每月浏览 *Nature Medicine*、*NEJM AI* 与 *The Lancet Digital Health*
+2. 阅读 MICCAI、MIDL、CHIL 与 ML4H 的公开论文集
+3. 配合本仓库的[论文综述](./papers_survey.md)阅读
+
+---
+
+## 十一、推荐关注
+
+- **arXiv 分类**：`cs.CV` 与 `eess.IV`（影像），`cs.CL`（临床 NLP），`q-bio.QM` 与 `q-bio.BM`（组学与分子）
+- **期刊**：*Nature Medicine*、*NEJM AI*、*The Lancet Digital Health*、*npj Digital Medicine*、*Medical Image Analysis*、*Radiology: Artificial Intelligence*、*JAMIA*
+- **开源项目**：[MONAI](https://monai.io)、[nnU-Net](https://github.com/MIC-DKFZ/nnUNet)、[TotalSegmentator](https://github.com/wasserth/TotalSegmentator)、[MedGemma](https://github.com/Google-Health/medgemma)、[Boltz](https://github.com/jwohlwend/boltz)、[OHIF Viewer](https://ohif.org)、[NVIDIA BioNeMo](https://developer.nvidia.com/bionemo)、[Transformers](https://huggingface.co/docs/transformers)
+- **模型评测**：[MedHELM 排行榜](https://medhelm.org/)
+
+---
+
+*最后更新：2026 年 12 月*
